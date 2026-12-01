@@ -31,7 +31,7 @@ This data encompasses the past 90 days of access data for articles in {{ include
 Hirsch's h-index is the largest number H such that H publications have at least H citations. It attempts to measure the productivity and impact of a researcher in a single number. <a href="http://en.wikipedia.org/wiki/Hirsch_index" class="urlextern" title="http://en.wikipedia.org/wiki/Hirsch_index"  rel="nofollow" target="_blank">Wikipedia entry</a>
 
 #### m-index
-The m-index is the h-index divided by the time (years) between the first and most recent publication.
+The m-index is defined as the h-index divided by number of years since the first published paper of the scientist (also called m-quotient).
 
 #### iN-index (where N is 10 or 100)
 

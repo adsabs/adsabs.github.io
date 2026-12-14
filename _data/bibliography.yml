@@ -393,7 +393,7 @@ sections:
         pub: "Monthly Notices of the Royal Astronomical Society"
   - id: citing_non_refereed
     title: "Non-refereed papers citing ADS/SciX literature"
-    total: 340
+    total: 342
     link: "https://scixplorer.org/search?q=%28citations%28docs%28library%2FrWiNDShzQ0adoQyx7RFKDg%29%29+OR+citations%28docs%28library%2FiETdWs2pSGajhFBI30X3UQ%29%29%29+-property%3Arefereed&sort=date+desc"
     papers:
       - bibcode: "2026arXiv261131181V"
@@ -523,9 +523,14 @@ sections:
         pub: "Nature Astronomy"
   - id: acknowledging
     title: "Papers acknowledging ADS or SciX"
-    total: 13868
+    total: 13890
     link: "https://scixplorer.org/search?q=ack%3A%28%3D%22Astrophysics+Data+System%22+OR+%3D%22Astrophysical+Data+System%22+OR+%3D%22NASA+ADS%22+OR+%3D%22NASA%2FADS%22+OR+%3D%22NASA%27s+ADS%22+OR+%3D%22NASA%E2%80%99s+ADS%22+OR+%3D%22NASAs+ADS%22+OR+%3D%22SAO%2FNASA+ADS%22+OR+%3D%22ADS+Abstract+Service%22+OR+%3D%22ADS+Bibliographic%22+OR+%3D%22Science+Explorer%22+OR+%3D%22SciX%22%29+OR+%28ack%3AADS+collection%3Aastronomy+-ack%3AALMA%29&sort=date+desc"
     papers:
+      - bibcode: "2027RAA....27c5006K"
+        title: "Long-term High-resolution Spectroscopic Monitoring of the Evolved Metal-poor Binary PS Gem"
+        authors: "Klochkova, V. G.; Panchuk, V. E.; Zhao, J. K.; et al."
+        year: "2027"
+        pub: "Research in Astronomy and Astrophysics"
       - bibcode: "2027RAA....27a5031C"
         title: "Chemo-dynamical Analysis of Eight UBC Open Clusters"
         authors: "Canbay, Remziye; Çınar, Deniz Cennet; Çalıșkan, Özcan; et al."
@@ -556,6 +561,11 @@ sections:
         authors: "Graham, Alister W."
         year: "2026"
         pub: "Monthly Notices of the Royal Astronomical Society"
+      - bibcode: "2026MNRAS.553g2035W"
+        title: "Detection of star formation in a near-pristine pocket of the Universe"
+        authors: "Welsh, Louise; Cooke, Ryan; Fumagalli, Michele; et al."
+        year: "2026"
+        pub: "Monthly Notices of the Royal Astronomical Society"
       - bibcode: "2026MNRAS.553g2030S"
         title: "A morpho-kinematic view of the Necklace Nebula"
         authors: "Santamaría, E.; Toalá, J. A.; Sabin, L.; et al."
@@ -566,21 +576,21 @@ sections:
         authors: "Hernández, Jesús; Manzo-Martínez, Ezequiel; Adame, Lucía; et al."
         year: "2026"
         pub: "Monthly Notices of the Royal Astronomical Society"
-      - bibcode: "2026MNRAS.553g1985A"
-        title: "An ALMA study of hub-filament systems - II. Quiescent filaments converging towards highly dynamic hubs"
-        authors: "Anderson, Michael; Peretto, Nicolas; Ragan, Sarah E.; et al."
-        year: "2026"
-        pub: "Monthly Notices of the Royal Astronomical Society"
-      - bibcode: "2026MNRAS.553g1967T"
-        title: "Chemical abundances and kinematics of two very metal-poor stars: HE 1421+0022 and HE 2150-1800"
-        authors: "Talukdar, Jinturaj; Goswami, Aruna; Mahanta, Upakul"
-        year: "2026"
-        pub: "Monthly Notices of the Royal Astronomical Society"
   - id: team_research
     title: "Research by ADS/SciX team members"
-    total: 1287
+    total: 1292
     link: "https://scixplorer.org/search?q=orcid%3A%28%220000-0002-4110-3511%22+OR+%220000-0003-4424-7366%22+OR+%220000-0003-4264-2450%22+OR+%220000-0002-8130-1440%22+OR+%220000-0001-9238-3667%22+OR+%220000-0003-1918-0622%22+OR+%220000-0001-8714-7774%22+OR+%220000-0003-0226-0343%22+OR+%220000-0001-6656-160X%22+OR+%220000-0001-7394-4545%22+OR+%220000-0001-6162-3963%22+OR+%220000-0003-4395-398X%22+OR+%220000-0003-1056-3627%22+OR+%220000-0001-7964-4420%22+OR+%220000-0002-6949-0090%22+OR+%220000-0002-8178-8463%22+OR+%220000-0002-1584-0171%22+OR+%220000-0002-6982-7191%22+OR+%220009-0000-7315-1844%22%29&sort=date+desc"
     papers:
+      - bibcode: "2026A&A...716C...1D"
+        title: "The high-altitude, inner-disc, and chemically peculiar open cluster UBC 1052: (Corrigendum)"
+        authors: "Donada, Judit; Casamiquela, Laia; Anders, Friedrich; et al."
+        year: "2026"
+        pub: "Astronomy and Astrophysics"
+      - bibcode: "2026A&A...716A.105R"
+        title: "AGNFormer: I. Reconstruction of active galactic nucleus spectra using a probabilistic transformer model"
+        authors: "Rouse, Benedict L.; Bauer, Franz E.; Różański, Tomasz; et al."
+        year: "2026"
+        pub: "Astronomy and Astrophysics"
       - bibcode: "2026wies.conf..142G"
         title: "TRACS: Telescope Reference Astronomy Categorization Dataset and Shared Task"
         authors: "Grezes, Felix; Lockhart, Kelly; Accomazzi, Alberto; et al."
@@ -696,13 +706,3 @@ sections:
         authors: "Kelbert, Anna; Bedrosian, Paul A.; Schultz, Adam; et al."
         year: "2026"
         pub: "Reviews of Geophysics"
-      - bibcode: "2026A&A...710A.381D"
-        title: "The high-altitude, inner-disc, and chemically peculiar open cluster UBC 1052"
-        authors: "Donada, Judit; Casamiquela, Laia; Anders, Friedrich; et al."
-        year: "2026"
-        pub: "Astronomy and Astrophysics"
-      - bibcode: "2026absc.conf27361B"
-        title: "Science Explorer (SciX): Supporting Open and Interdisciplinary Science"
-        authors: "Bartlett, Jennifer Lynn; Koch, Jennifer"
-        year: "2026"
-        pub: "The Astrobiology Science Conference (AbSciCon) 2026"

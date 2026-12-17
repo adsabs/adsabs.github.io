@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADS journal abbreviations</title>
+<meta name="claude:search" content="A searchable lookup table of ADS bibliographic stems (journal and conference abbreviations) with their full titles. Type in one box to filter tens of thousands of rows instantly, narrow to refereed or non-refereed journals, conferences and books, and open each one as a SciX search. Looks like a ruled library catalog index on a stone-coloured page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* VOICE: a reference desk tool — quiet, exact, fast.
+   IDEA: a library catalog index: ruled rows, the abbreviation set in type like a call number.
+   PICTURE: the live, ruled list itself, right under the search box.
+   COLOUR and TYPE: stone ground, black ink, brick accent for matches; Schibsted Grotesk + IBM Plex Mono.
+   LAYOUT: title and search band, then the full-width list; stacks to two-line rows on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#6b655d,#9c958b);--rule:light-dark(#d9d4cc,#34302b);--acc:light-dark(#c8371e,#f0674c);--hl:light-dark(#f6d9cf,#5a2418)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:clamp(24px,4vw,48px) 0 18px}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;margin:0 0 8px;font-weight:700;text-wrap:balance}
+.lede{margin:0;color:var(--mute);max-width:66ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.q{flex:1 1 360px;position:relative}
+.q input{width:100%;font:inherit;font-size:18px;padding:12px 44px 12px 16px;border:2px solid var(--ink);border-radius:6px;background:var(--panel);color:var(--ink);min-height:52px}
+.q input:focus{outline:3px solid var(--acc);outline-offset:2px}
+.q kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font:12px "IBM Plex Mono",monospace;color:var(--mute);border:1px solid var(--rule);border-radius:4px;padding:1px 6px}
+select{font:inherit;min-height:52px;padding:0 12px;border:2px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--ink)}
+select:focus-visible,.chip:focus-visible,.cp:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border:1.5px solid var(--rule);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.chip b{font-weight:600;color:var(--mute);margin-left:6px;font-variant-numeric:tabular-nums}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] b{color:inherit;opacity:.7}
+.status{margin:14px 0 8px;color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+.status strong{color:var(--ink)}
+</style>
+<div class="wrap">
+<header>
+  <h1>ADS journal abbreviations</h1>
+  <p class="lede">Search every bibliographic stem by abbreviation or by words in the title, then click an abbreviation to see its records in SciX. All words must match; accents and the padding dots are ignored.</p>
+  <div class="bar">
+    <label class="q"><span hidden>Search</span><input id="q" type="search" placeholder="Try ApJ, Icarus, or spie photon" autocomplete="off" spellcheck="false" disabled><kbd>/</kbd></label>
+    <select id="sort" aria-label="Sort order"><option value="best">Best match</option><option value="stem">Abbreviation A–Z</option><option value="title">Title A–Z</option></select>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by type"></div>
+  <p class="status" id="status" aria-live="polite">Loading the list…</p>
+</header>
+</div>
+
+<style>
+.list{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--panel)}
+.head,.row{display:grid;grid-template-columns:9.5rem 10.5rem minmax(0,1fr) 104px;align-items:center;gap:16px;padding:0 max(4vw,16px)}
+.head{font-size:13px;color:var(--mute);height:36px;border-bottom:1px solid var(--rule)}
+.vp{height:clamp(360px,68vh,900px);overflow-y:auto;position:relative;overscroll-behavior:contain}
+.sp{position:relative}
+.row{position:absolute;left:0;right:0;height:var(--rh,46px);border-bottom:1px solid var(--rule)}
+.row:hover{background:color-mix(in srgb,var(--acc) 6%,transparent)}
+.st{font:500 15px "IBM Plex Mono",monospace;white-space:pre}
+.st i{font-style:normal;color:var(--mute);opacity:.55}
+.ty{font-size:13px;color:var(--mute);white-space:nowrap}
+.ty.RJ,.ty.RC{color:var(--acc);font-weight:600}
+a.st{justify-self:start;color:inherit;text-decoration:none;border-bottom:1.5px solid var(--rule)}a.st:hover,a.st:focus-visible{color:var(--acc);border-color:var(--acc);outline:none}
+.ti{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+mark{background:var(--hl);color:inherit;border-radius:2px}
+.cp{font:inherit;font-size:13px;min-height:32px;border:1px solid var(--rule);border-radius:5px;background:transparent;color:var(--ink);cursor:pointer}
+.cp.ok{border-color:var(--acc);color:var(--acc)}
+.empty{padding:48px 16px;text-align:center;color:var(--mute)}
+@media(max-width:600px){
+  .head{display:none}
+  .row{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;gap:2px 10px;padding-block:8px;align-content:center}
+  .st{grid-column:1}.ty{grid-column:2;grid-row:1;justify-self:end}
+  .ti{grid-column:1/-1;grid-row:2;font-size:15px}
+  .cp{display:none}
+  .q kbd{display:none}
+}
+</style>
+<div class="list">
+  <div class="head"><span>Abbreviation</span><span>Type</span><span>Title</span><span></span></div>
+  <div class="vp" id="vp" tabindex="0" aria-label="Results"><div class="sp" id="sp"></div></div>
+</div>
+
+<style>
+footer{padding:20px 0 40px;color:var(--mute);font-size:14px}
+footer p{margin:0 0 6px;max-width:80ch}
+</style>
+<div class="wrap"><footer>
+  <p>Click an abbreviation to open its records in SciX, or use Copy query to take the search with you, for example <span class="mono">bibstem:"IAUS" volume:5 year:1958</span>.</p>
+  <p>Source: <span class="mono">bibstems.dat</span>, processed by <span class="mono">build_journals.py</span>.</p>
+</footer></div>
+
+<script>
+{
+const TYPES={RJ:'Refereed journal',NJ:'Journal',RC:'Refereed conf/book',NC:'Conf/book'};
+let BASE='https://scixplorer.org/search?sort=date+desc&q=';
+const $=id=>document.getElementById(id);
+const qEl=$('q'),sortEl=$('sort'),chipsEl=$('chips'),statusEl=$('status'),vp=$('vp'),sp=$('sp');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const fmt=n=>n.toLocaleString('en-US');
+let S=[],T=[],TI=[],Q=[],K=[],HAY=[],posStem,posTitle,res=[],type='all',RH=46;
+
+function save(){try{localStorage.setItem('bibq',JSON.stringify({q:qEl.value,type,sort:sortEl.value}))}catch(e){}}
+function load(){try{const o=JSON.parse(localStorage.getItem('bibq')||'null');if(o){qEl.value=o.q||'';type=o.type||'all';sortEl.value=o.sort||'best'}}catch(e){}}
+
+function chips(counts){
+  const opts=[['all','All',counts.all],['RJ','Refereed journals',counts.RJ],['NJ','Non-refereed journals',counts.NJ],['RC','Refereed conferences & books',counts.RC],['NC','Non-refereed conferences & books',counts.NC]];
+  chipsEl.innerHTML=opts.map(([k,l,n])=>`<button class="chip" data-t="${k}" aria-pressed="${type===k}">${l}<b>${fmt(n)}</b></button>`).join('');
+}
+
+function run(){
+  const raw=qEl.value.trim();
+  const terms=norm(raw).split(/\s+/).map(t=>t.replace(/\./g,'')).filter(Boolean);
+  const whole=terms.join('');
+  const counts={all:0,RJ:0,NJ:0,RC:0,NC:0};
+  const out=[];
+  for(let i=0;i<S.length;i++){
+    const h=HAY[i];let ok=true;
+    for(const t of terms){if(!h.includes(t)){ok=false;break}}
+    if(!ok)continue;
+    counts.all++;if(T[i] in counts)counts[T[i]]++;
+    if(type==='all'||T[i]===type)out.push(i);
+  }
+  const sort=sortEl.value;
+  if(sort==='title')out.sort((a,b)=>posTitle[a]-posTitle[b]);
+  else if(sort==='stem'||!whole)out.sort((a,b)=>posStem[a]-posStem[b]);
+  else{
+    const sc=i=>K[i]===whole?0:K[i].startsWith(whole)?1:2;
+    out.sort((a,b)=>sc(a)-sc(b)||posStem[a]-posStem[b]);
+  }
+  res=out;chips(counts);
+  statusEl.innerHTML=raw||type!=='all'
+    ?`<strong>${fmt(res.length)}</strong> of ${fmt(S.length)} entries`
+    :`<strong>${fmt(S.length)}</strong> entries`;
+  sp.style.height=res.length*RH+'px';
+  vp.scrollTop=0;draw();save();
+}
+
+function hiTitle(t,terms){
+  let h=esc(t);
+  for(const w of terms){
+    if(w.length<2||/[^a-z0-9 ]/.test(w))continue;
+    h=h.replace(new RegExp('('+w+')(?![^<]*>)','gi'),'<mark>$1</mark>');
+  }
+  return h;
+}
+
+function draw(){
+  if(!res.length){sp.innerHTML=S.length?'<div class="empty">No matches. Try fewer words, or set the type filter to All.</div>':'';return}
+  const terms=norm(qEl.value).split(/\s+/).filter(Boolean);
+  const first=Math.max(0,Math.floor(vp.scrollTop/RH)-8);
+  const last=Math.min(res.length,first+Math.ceil(vp.clientHeight/RH)+16);
+  let h='';
+  for(let r=first;r<last;r++){
+    const i=res[r];
+    h+=`<div class="row" style="top:${r*RH}px">${Q[i]?`<a class="st" href="${esc(BASE+encodeURIComponent(Q[i]))}" target="_blank" rel="noopener" title="Search SciX: ${esc(Q[i])}">`:'<span class="st">'}${esc(S[i]).replace(/\.+/g,m=>'<i>'+m+'</i>')}${Q[i]?'</a>':'</span>'}<span class="ty ${T[i]}">${TYPES[T[i]]||'Unclassified'}</span><span class="ti" title="${esc(TI[i])}">${hiTitle(TI[i],terms)}</span>${Q[i]?`<button class="cp" data-i="${i}" aria-label="Copy query for ${esc(S[i])}">Copy query</button>`:'<span></span>'}</div>`;
+  }
+  sp.innerHTML=h;
+}
+
+function setRH(){
+  RH=matchMedia('(max-width:600px)').matches?64:46;
+  document.documentElement.style.setProperty('--rh',RH+'px');
+}
+
+let tm;
+qEl.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(run,90)});
+sortEl.addEventListener('change',run);
+chipsEl.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){type=b.dataset.t;run()}});
+vp.addEventListener('scroll',()=>requestAnimationFrame(draw),{passive:true});
+sp.addEventListener('click',async e=>{
+  const b=e.target.closest('.cp');if(!b)return;
+  const v=Q[+b.dataset.i];
+  try{await navigator.clipboard.writeText(v);b.textContent='Copied';b.classList.add('ok')}
+  catch(err){b.textContent=v}
+  setTimeout(()=>{b.textContent='Copy query';b.classList.remove('ok')},1400);
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&document.activeElement!==qEl){e.preventDefault();qEl.focus();qEl.select()}
+  else if(e.key==='Escape'&&document.activeElement===qEl&&qEl.value){qEl.value='';run()}
+});
+const mq=matchMedia('(max-width:600px)');
+const onMq=()=>{setRH();sp.style.height=res.length*RH+'px';draw()};
+mq.addEventListener?mq.addEventListener('change',onMq):mq.addListener(onMq);
+const ro=new ResizeObserver(()=>draw());ro.observe(vp);
+
+async function init(){
+  setRH();load();
+  let text='';
+  try{
+    const r=await fetch('journals.tsv');
+    if(!r.ok)throw new Error(r.status);
+    const rd=r.body.getReader(),dec=new TextDecoder();let got=0;
+    for(;;){const {done,value}=await rd.read();if(done)break;got+=value.length;text+=dec.decode(value,{stream:true});statusEl.textContent=`Loading the list… ${(got/1048576).toFixed(1)} MB`}
+    text+=dec.decode();
+  }catch(e){statusEl.textContent='The list could not be loaded. Keep journals.tsv in the same folder as this page.';return}
+  const lines=text.split('\n');
+  let n=0;
+  for(;n<lines.length&&lines[n].startsWith('#');n++){const m=lines[n].match(/^#scix_base=(https:\/\/\S+)/);if(m)BASE=m[1]}
+  for(n++;n<lines.length;n++){
+    const l=lines[n];if(!l)continue;
+    const [s,t,ti,q]=l.split('\t');
+    S.push(s);T.push(t);TI.push(ti||'');Q.push(q||'');
+    const k=s.replace(/\./g,'').toLowerCase();K.push(k);HAY.push(k+'\u0001'+norm(ti));
+  }
+  const col=new Intl.Collator('en',{sensitivity:'base',numeric:true});
+  const idx=S.map((_,i)=>i);
+  posStem=new Int32Array(S.length);posTitle=new Int32Array(S.length);
+  idx.slice().sort((a,b)=>K[a]<K[b]?-1:K[a]>K[b]?1:0).forEach((i,p)=>posStem[i]=p);
+  idx.slice().sort((a,b)=>col.compare(TI[a],TI[b])).forEach((i,p)=>posTitle[i]=p);
+  qEl.disabled=false;qEl.focus({preventScroll:true});run();
+}
+init();
+}
+</script>
+</body>
+</html>

@@ -3,17 +3,22 @@
 #
 # photo is optional. Paths are under site.baseurl. Members without a photo
 # render as an initials tile on the SciX team mosaic.
+#
+# orcid is optional. It is used by scripts/fetch-bibliography.py to list the
+# team's research on the Bibliography page.
 
 team_members:
   - id: aaccomazzi
     name: "Dr. Alberto Accomazzi"
     title: "PI & Program Manager"
+    orcid: "0000-0002-4110-3511"
     order: 1
     photo: /about/team/img/accomazzi.jpg
 
   - id: mkurtz
     name: "Dr. Michael J. Kurtz"
     title: "Project Scientist Emeritus"
+    orcid: "0000-0002-6949-0090"
     order: 2
     photo: /about/team/img/kurtz.jpg
     role_type: "research_associate"
@@ -21,6 +26,7 @@ team_members:
   - id: pprotopapas
     name: "Dr. Pavlos Protopapas"
     title: "Interim Project Scientist for Data Science"
+    orcid: "0000-0002-8178-8463"
     order: 3
     photo: /about/team/img/protopapas.jpg
     role_type: "research_associate"
@@ -28,30 +34,35 @@ team_members:
   - id: csterngrant
     name: "Carolyn Stern Grant"
     title: "Data Ingestion Lead"
+    orcid: "0000-0003-4424-7366"
     order: 4
     photo: /about/team/img/csg.jpg
 
   - id: ehenneken
     name: "Edwin Henneken"
     title: "Content, Curation & Collaborations Lead"
+    orcid: "0000-0003-4264-2450"
     order: 5
     photo: /about/team/img/ehennekenADS.png
 
   - id: klockhart
     name: "Dr. Kelly Lockhart"
     title: "Technical Lead"
+    orcid: "0000-0002-8130-1440"
     order: 6
     photo: /about/team/img/lockhart.jpeg
 
   - id: thostetler
     name: "Tim Hostetler"
     title: "User Interface and Front-End Development"
+    orcid: "0000-0001-9238-3667"
     order: 7
     photo: /about/team/img/tim.jpg
 
   - id: mtempleton
     name: "Dr. Matthew Templeton"
     title: "Data Integration Manager"
+    orcid: "0000-0003-1918-0622"
     order: 8
     photo: /about/team/img/matthew_templeton.jpg
 
@@ -63,6 +74,7 @@ team_members:
   - id: fgrezes
     name: "Dr. Felix Grezes"
     title: "Machine Learning and Natural Language Processing"
+    orcid: "0000-0001-8714-7774"
     order: 10
     photo: /about/team/img/fgrezes.jpg
 
@@ -81,12 +93,14 @@ team_members:
   - id: tjacovich
     name: "Dr. Taylor Jacovich"
     title: "Back-End Development & Data Analysis"
+    orcid: "0000-0003-0226-0343"
     order: 13
     photo: /about/team/img/tjacovich.jpeg
 
   - id: dchivvis
     name: "Daniel Chivvis"
     title: "Digital Technologies Development Librarian"
+    orcid: "0000-0001-6656-160X"
     order: 14
     photo: /about/team/img/dchivvis.png
 
@@ -103,18 +117,21 @@ team_members:
   - id: jbartlett
     name: "Dr. Jennifer Bartlett"
     title: "Astrophysics Project Scientist"
+    orcid: "0000-0001-7394-4545"
     order: 17
     photo: /about/team/img/bartlett.jpg
 
   - id: mpolimera
     name: "Dr. Mugdha Polimera"
     title: "Back-End Development & Astrophysicist"
+    orcid: "0000-0001-6162-3963"
     order: 18
     photo: /about/team/img/mpolimera.jpg
 
   - id: akelbert
     name: "Dr. Anna Kelbert"
     title: "Earth Science Project Scientist"
+    orcid: "0000-0003-4395-398X"
     order: 19
     photo: /about/team/img/akelbert.jpg
 
@@ -126,11 +143,13 @@ team_members:
   - id: jpomerantz
     name: "Dr. Jeffrey Pomerantz"
     title: "Digital Technologies Development Librarian"
+    orcid: "0000-0003-1056-3627"
     order: 21
 
   - id: aalkan
     name: "Dr. Atilla Kaan Alkan"
     title: "Postdoctoral Research Fellow"
+    orcid: "0000-0001-7964-4420"
     order: 22
     photo: /about/team/img/aalkan.jpg
 
@@ -144,6 +163,7 @@ team_members:
   - id: sblancocuaresma
     name: "Dr. Sergi Blanco-Cuaresma"
     title: "ADS/SciX Research Associate"
+    orcid: "0000-0002-1584-0171"
     order: 24
     role_type: "research_associate"
     photo: /about/team/img/sergi.jpeg
@@ -151,6 +171,7 @@ team_members:
   - id: sjarmak
     name: "Dr. Stephanie Jarmak"
     title: "ADS/SciX Research Associate"
+    orcid: "0000-0002-6982-7191"
     order: 25
     role_type: "research_associate"
     photo: /about/team/img/sjarmak.png
@@ -158,6 +179,7 @@ team_members:
   - id: lhees
     name: "Lisa Hees, MLIS"
     title: "ADS/SciX Research Associate"
+    orcid: "0009-0000-7315-1844"
     order: 26
     role_type: "research_associate"
     photo: /about/team/img/lhees.jpg

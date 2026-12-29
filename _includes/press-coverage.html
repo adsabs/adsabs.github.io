@@ -22,7 +22,7 @@ Parameters:
 
   <div id="press-coverage-box-{{ press_set }}" class="press-coverage-box" data-press-toggle="{{ press_set }}">
     <div class="press-coverage-header">
-      <h4><i class="fa fa-newspaper-o" aria-hidden="true"></i>{{ press_title }}</h4>
+      <h3><i class="fa fa-newspaper-o" aria-hidden="true"></i>{{ press_title }}</h3>
       <button type="button" class="close-button" aria-label="Close {{ press_title | downcase }}" data-press-close="{{ press_set }}">&times;</button>
     </div>
     <ul>
@@ -34,7 +34,7 @@ Parameters:
 </div>
 
 <div class="press-coverage-box-desktop">
-  <h4><i class="fa fa-newspaper-o" aria-hidden="true"></i>{{ press_title }}</h4>
+  <h3><i class="fa fa-newspaper-o" aria-hidden="true"></i>{{ press_title }}</h3>
   <ul>
     {% for item in press_items %}
     <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a><br><small>{{ item.outlet }}</small></li>

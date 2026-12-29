@@ -1,7 +1,7 @@
 <!--googleoff: all-->
 {% assign u = page.url %}
 {% assign in_project = false %}
-{% if u contains '/about/history' or u contains '/about/awards' or u contains '/about/initiatives' %}
+{% if u contains '/about/history' or u contains '/about/awards' or u contains '/about/bibliography' or u contains '/about/initiatives' %}
   {% assign in_project = true %}
 {% endif %}
 {% assign in_people = false %}
@@ -30,6 +30,7 @@
           <a href="{{ site.baseurl }}/about/history/"><li class="list-group-item{% if u contains '/about/history' %} active{% endif %}">History</li></a>
           <a href="{{ site.baseurl }}/about/initiatives/"><li class="list-group-item{% if u contains '/about/initiatives' %} active{% endif %}">Initiatives</li></a>
           <a href="{{ site.baseurl }}/about/awards"><li class="list-group-item{% if u == '/about/awards' %} active{% endif %}">Awards</li></a>
+          <a href="{{ site.baseurl }}/about/bibliography/"><li class="list-group-item{% if u contains '/about/bibliography' %} active{% endif %}">Bibliography</li></a>
         </ul>
       </div>
     </div>

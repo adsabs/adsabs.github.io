@@ -1,0 +1,84 @@
+# Photobook for the Smithsonian Digital Innovation Award post.
+# Rendered by _includes/photobook.html; styled by _sass/_photobook.scss.
+#
+# Items render in the order listed, on a 12 column grid.
+#
+# Photo item
+#   src          image path from the site root, e.g. blog/images/photo.jpg
+#   alt          what the photo shows, for screen readers (required)
+#   caption      one line shown on the tile and in the viewer
+#   credit       photographer or source, shown in the viewer
+#   span         tile width in columns: 4, 6, 8 or 12 (default 4)
+#   focus        which part of the photo to keep when the tile crops it,
+#                as a CSS object-position value such as `top` (default center)
+#
+# Video item
+#   type         video
+#   src          path to an .mp4 from the site root
+#   poster       path to the still shown on the tile
+#   alt, caption, credit, span, focus as for a photo
+
+title: From the ceremony
+intro: >-
+  Photos and video from the Smithsonian Excellence in Digital Awards ceremony and
+  reception in Washington, DC, on November 19, 2026.
+
+items:
+  - src: blog/images/blog_2026-12-10-si-award-before.jpg
+    alt: >-
+      Four people sit in a row of red theater seats marked Reserved, with a
+      fifth standing behind them, in a mostly empty auditorium.
+    caption: Before the ceremony began
+    span: 8
+  - src: blog/images/blog_2026-12-10-si-award-audience.jpg
+    alt: Three people seated in red theater seats look toward the stage.
+    caption: In the audience during the ceremony
+    span: 4
+  - type: video
+    src: blog/images/blog_2026-12-10-si-award-team-on-stage.mp4
+    poster: blog/images/blog_2026-12-10-si-award-video-poster.jpg
+    alt: >-
+      Team members walk onto the stage one by one, receive their awards and
+      line up in front of a slide that reads Digital Innovation Award, SAO
+      Science Explorer (SciX) Team.
+    caption: The SciX team is called to the stage
+    span: 6
+  - src: blog/images/blog_2026-12-10-si-award-on-stage.jpg
+    alt: >-
+      Eight people stand in a row on a stage holding dark award folders, with
+      a ninth person at the right. A slide behind them lists the names of the
+      Science Explorer (SciX) Team.
+    caption: On stage with the awards
+    span: 6
+  - src: blog/images/blog_2026-12-10-si-award-reception-2.jpg
+    alt: >-
+      Three people talk at a crowded reception, holding plates and glasses.
+      Name badges read Alberto Accomazzi and Anna Kelbert, Digital Innovation
+      Awardees.
+    caption: Conversations after the ceremony
+    span: 4
+  - src: blog/images/blog_2026-12-10-si-award-reception-1.jpg
+    alt: >-
+      Four people smile at the camera at the reception. One wears a name
+      badge that reads Mugdha Polimera, Digital Innovation Awardee.
+    caption: Celebrating at the reception
+    span: 8
+    focus: top
+  - src: blog/images/blog_2026-12-10-si-award-selfie.jpg
+    alt: Eight people crowd into a smiling group selfie at the reception.
+    caption: A team selfie
+    span: 6
+  - src: blog/images/blog_2026-12-10-si-award-gallery.jpg
+    alt: >-
+      Eight people wearing name badges stand in a museum gallery in front of a
+      projection of colorful symbols, including a crane, a lotus and a dragon.
+    caption: The team in the museum galleries
+    span: 6
+  - src: blog/images/blog_2026-12-10-si-award-reception-3.jpg
+    alt: >-
+      Three people talk around a cocktail table with a yellow chevron
+      tablecloth. Name badges read Kelly Lockhart and Paul Di Re, Digital
+      Innovation Awardees.
+    caption: Kelly Lockhart and Paul Di Re at the reception
+    span: 12
+    focus: center 25%

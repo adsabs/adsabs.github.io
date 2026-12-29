@@ -9,7 +9,7 @@ layout: about_layout_scix
   </script>
   {% endfor %}
 
-  <nav id="about-rail" class="about-shell-rail left-nav sidebar-offcanvas col-xs-6 col-sm-6">
+  <div id="about-rail" class="about-shell-rail left-nav sidebar-offcanvas col-xs-6 col-sm-6">
     <button
       class="about-rail-toggle"
       type="button"
@@ -24,7 +24,7 @@ layout: about_layout_scix
     <div id="about-rail-nav" class="about-rail-nav">
       {%include about-left-nav_scix.html %}
     </div>
-  </nav>
+  </div>
 
   <main class="post main-content about-shell-main col-xs-12">
     {%comment%}
@@ -45,7 +45,9 @@ layout: about_layout_scix
     <div class="about-shell-inner">
       <header class="post-header">
         {%unless page.no-header %}
+        {% if page.title %}
         <h2 class="post-title">{{ page.title }}</h2>
+        {% endif %}
         {% if page.subtitle %}
         <div class="post-subtitle">{{ page.subtitle }}</div>
         {% elsif page.team_id %}

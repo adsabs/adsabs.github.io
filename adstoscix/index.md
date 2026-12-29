@@ -6,7 +6,7 @@ title: 'Transition from ADS to SciX'
 <section class="flyer">
   <header class="flyer-header">
     <div class="flyer-text">
-      <h1>What to Know About the ADS Transition to SciX</h1>
+      <h1>ADS transitions to SciX on November 16, 2026</h1>
       <p>
         The Astrophysics Data System (ADS) is evolving into Science Explorer (SciX) — the digital library and information hub for Astrophysics, Planetary Science, Heliophysics, and Earth Science. This expanded scope brings the innovative information services long used by astronomers to new disciplines, fostering cross-disciplinary discovery and innovation.
       </p>
@@ -32,7 +32,7 @@ title: 'Transition from ADS to SciX'
         <path d="M5 12h14M12 5l7 7-7 7"/>
       </svg>
     </a>
-    <a href="{{ site.baseurl }}/adstoscix/quick-start" class="btn-secondary" target="_blank">
+    <a href="{{ site.baseurl }}/scixhelp/#ads-users" class="btn-secondary" target="_blank">
       <span>Quick Start Guide</span>
     </a>
     <a href="https://www.youtube.com/watch?v=sgJ-LolRLu8" class="btn-secondary" target="_blank">

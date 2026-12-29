@@ -1,0 +1,111 @@
+{% comment %}
+Photobook: a mosaic of photos and videos, with a full screen viewer.
+
+Include it with one parameter: `book`, the name of the data file.
+
+Content lives in _data/photobooks/<book>.yml (fields are documented there);
+styling lives in _sass/_photobook.scss.
+
+Without JavaScript each tile is a plain link to the photo or video file.
+{% endcomment %}
+{% assign book = site.data.photobooks[include.book] %}
+{% if book %}
+<section class="photobook" id="photobook-{{ include.book }}">
+  <h3 class="photobook-title">{{ book.title }}</h3>
+  {% if book.intro %}<p class="photobook-intro">{{ book.intro }}</p>{% endif %}
+
+  <div class="photobook-grid">
+    {% for item in book.items %}
+    {% assign is_video = false %}{% if item.type == 'video' %}{% assign is_video = true %}{% endif %}
+    <a class="photobook-tile{% if is_video %} photobook-tile--video{% endif %} photobook-span-{{ item.span | default: 4 }}"
+       href="{{ site.baseurl }}/{{ item.src }}"
+       data-photobook-item{% if is_video %} data-video{% endif %}
+       data-caption="{{ item.caption | escape }}"
+       data-credit="{{ item.credit | escape }}">
+      <img src="{{ site.baseurl }}/{% if is_video %}{{ item.poster }}{% else %}{{ item.src }}{% endif %}" alt="{% if is_video %}Video: {% endif %}{{ item.alt | strip | escape }}" loading="lazy"{% if item.focus %} style="object-position: {{ item.focus }};"{% endif %}>
+      {% if is_video %}<span class="photobook-play" aria-hidden="true"></span>{% endif %}
+      {% if item.caption %}<span class="photobook-caption">{{ item.caption }}</span>{% endif %}
+    </a>
+    {% endfor %}
+  </div>
+
+  <dialog class="photobook-viewer" aria-label="{{ book.title }}: photo and video viewer">
+    <button type="button" class="photobook-viewer-btn photobook-viewer-close" aria-label="Close">&times;</button>
+    <button type="button" class="photobook-viewer-btn photobook-viewer-prev" aria-label="Previous">&lsaquo;</button>
+    <figure class="photobook-viewer-figure">
+      <img class="photobook-viewer-img" src="" alt="">
+      <video class="photobook-viewer-video" controls muted playsinline preload="none" hidden></video>
+      <figcaption>
+        <span class="photobook-viewer-caption"></span>
+        <span class="photobook-viewer-credit"></span>
+        <span class="photobook-viewer-count"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="photobook-viewer-btn photobook-viewer-next" aria-label="Next">&rsaquo;</button>
+  </dialog>
+</section>
+
+<script>
+  (function () {
+    var book = document.getElementById('photobook-{{ include.book }}');
+    var viewer = book && book.querySelector('.photobook-viewer');
+    if (!viewer || typeof viewer.showModal !== 'function') return;
+
+    var photos = Array.prototype.slice.call(book.querySelectorAll('[data-photobook-item]'));
+    var img = viewer.querySelector('.photobook-viewer-img');
+    var video = viewer.querySelector('.photobook-viewer-video');
+    var caption = viewer.querySelector('.photobook-viewer-caption');
+    var credit = viewer.querySelector('.photobook-viewer-credit');
+    var count = viewer.querySelector('.photobook-viewer-count');
+    var current = 0;
+
+    function show(index) {
+      current = (index + photos.length) % photos.length;
+      var tile = photos[current];
+      var isVideo = 'video' in tile.dataset;
+      video.pause();
+      video.hidden = !isVideo;
+      img.hidden = isVideo;
+      if (isVideo) {
+        video.src = tile.href;
+        video.muted = true;
+        video.play().catch(function () {});
+        video.setAttribute('aria-label', tile.querySelector('img').alt);
+      } else {
+        img.src = tile.href;
+        img.alt = tile.querySelector('img').alt;
+      }
+      caption.textContent = tile.dataset.caption;
+      credit.textContent = tile.dataset.credit ? 'Photo: ' + tile.dataset.credit : '';
+      count.textContent = current + 1 + ' / ' + photos.length;
+    }
+
+    photos.forEach(function (tile, index) {
+      tile.addEventListener('click', function (event) {
+        event.preventDefault();
+        show(index);
+        viewer.showModal();
+      });
+    });
+
+    var single = photos.length < 2;
+    viewer.querySelector('.photobook-viewer-prev').hidden = single;
+    viewer.querySelector('.photobook-viewer-next').hidden = single;
+
+    viewer.querySelector('.photobook-viewer-close').addEventListener('click', function () { viewer.close(); });
+    viewer.querySelector('.photobook-viewer-prev').addEventListener('click', function () { show(current - 1); });
+    viewer.querySelector('.photobook-viewer-next').addEventListener('click', function () { show(current + 1); });
+    viewer.addEventListener('click', function (event) {
+      if (event.target === viewer) viewer.close();
+    });
+    viewer.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowLeft') show(current - 1);
+      if (event.key === 'ArrowRight') show(current + 1);
+    });
+    viewer.addEventListener('close', function () {
+      video.pause();
+      photos[current].focus();
+    });
+  })();
+</script>
+{% endif %}

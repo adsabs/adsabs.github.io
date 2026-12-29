@@ -76,7 +76,7 @@ Moving ADS users to SciX is one step in a longer effort. The collection is still
 We also want SciX to work equally well for people in different fields. Users can already select a discipline, which influences how their results are ranked. However, query expansion and interpretation still use a common backbone today, and this can lead to surprising or low quality results. Discipline-aware search will close that gap by interpreting search terms the way researchers in each field use them. To make discovery even easier, we are investigating a natural-language query interface for SciX and building better integrations with AI assistants using standards such as the Model Context Protocol (MCP).
 
 <div class="highlight-box highlight-box-yellow">
-As more researchers turn to these tools, we aim for SciX to be a foundation they can trust, where every result leads back to the papers, data, and software it came from.
+As more researchers turn to these tools, we aim for SciX to be a trusted foundation—linking directly to the papers, data, and software that drive discovery.
 </div>
 
 <h3 style="color: #5FBFAE;">About the awards</h3>

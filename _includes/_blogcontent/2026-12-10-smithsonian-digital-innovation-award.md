@@ -13,7 +13,7 @@
 
 The award recognizes the work of the twenty team members who extended ADS to all of the Earth and space sciences.
 
-Many of you already use SciX to find papers and the data and software behind them. What sets it apart from ADS is its breadth: because SciX covers many fields in one place, it can bring out connections between them, such as a climate model built for Earth that was reused to study the atmosphere of an exoplanet. It builds on a service with a wide reach: in fiscal year 2025, ADS recorded 11.6 million engaged sessions from researchers in more than 100 countries.
+Many of you already use SciX to find papers and the data and software behind them. What sets it apart from ADS is its breadth: because SciX covers many fields in one place, it can bring out connections between them, such as a climate model built for Earth that was reused to study the atmosphere of an exoplanet. It builds on a service with a wide reach: in 2025, ADS recorded 11.6 million engaged sessions from researchers in more than 100 countries.
 
 <div class="awards-page">
   <div class="awards-grid" style="margin: 2.5rem 0 3rem; align-items: stretch;">
@@ -27,12 +27,12 @@ Many of you already use SciX to find papers and the data and software behind the
     </div>
     <div class="awards-card awards-card--si awards-span-4">
       <p class="awards-year">11.6 million</p>
-      <p class="awards-blurb">In fiscal year 2025, ADS recorded 11.6 million engaged sessions from researchers in more than 100 countries.</p>
+      <p class="awards-blurb">In 2025, ADS recorded 11.6 million engaged sessions from researchers in more than 100 countries.</p>
     </div>
   </div>
 </div>
 
-As the PI of both ADS and SciX, I was extremely gratified to learn that our parent institution had selected us for this prize. Astronomers around the world have long valued ADS as an essential resource, but it has been little known outside that community. The transition to SciX adds two things: content that is relevant to many more Smithsonian researchers, and better connections between papers, data, and software.
+The entire ADS and SciX team was extremely gratified to learn that its parent institution had selected the project for this prize. Astronomers around the world have long valued ADS as an essential resource, but it has been little known outside that community. The transition to SciX adds two things: content that is relevant to many more Smithsonian researchers, and better connections between papers, data, and software.
 
 In announcing the award, the Excellence in Digital Awards Team summarized the innovative aspects of the project this way:
 
@@ -45,28 +45,28 @@ Rather than simply returning lists of publications, SciX connects papers to the 
 The Smithsonian was founded in 1846 for "the increase and diffusion of knowledge," and our nomination argued that a free, open search engine for science is close to a literal reading of that charge. Here is what that looks like for SciX today:
 
 <div class="awards-page">
-  <div class="awards-grid" style="margin: 2.5rem 0 3rem; align-items: stretch;">
-    <div class="awards-card awards-card--sla awards-span-6">
-      <h4 class="awards-card-title">From astronomy to the Earth and space sciences</h4>
+  <ul class="awards-grid" style="margin: 2.5rem 0 3rem; padding: 0; list-style: none; align-items: stretch;">
+    <li class="awards-card awards-card--sla awards-span-6">
+      <h4 class="awards-card-title">Expanding from astronomy to the Earth and space sciences</h4>
       <p class="awards-blurb">SciX now covers geology, oceanography, meteorology, climate science, ecology, and other fields alongside astrophysics. Many of these are studied across the Smithsonian, from volcanoes and meteorites at the National Museum of Natural History to coastal ecosystems at the Smithsonian Environmental Research Center.</p>
-    </div>
-    <div class="awards-card awards-card--sla awards-span-6">
-      <h4 class="awards-card-title">Growth without losing curation</h4>
+    </li>
+    <li class="awards-card awards-card--sla awards-span-6">
+      <h4 class="awards-card-title">Growing without losing curation</h4>
       <p class="awards-blurb">The collection grew about 2.5 times, to more than 36 million records, including 15 million in Earth science. This meant re-engineering nearly every ingestion and curation process. We use machine learning to help assign records to disciplines, building on rules first written by our curators, so that AI supports their expertise rather than replacing it.</p>
-    </div>
-    <div class="awards-card awards-card--sla awards-span-4">
-      <h4 class="awards-card-title">Connections, not just papers</h4>
+    </li>
+    <li class="awards-card awards-card--sla awards-span-4">
+      <h4 class="awards-card-title">Connecting more than papers</h4>
       <p class="awards-blurb">SciX links articles to the datasets, software, observing proposals, and grants behind them. More than 70% of the 2023 articles from The Astrophysical Journal have linked data products. These links help researchers find and reuse data, and help funders see the impact of what they support.</p>
-    </div>
-    <div class="awards-card awards-card--sla awards-span-4">
-      <h4 class="awards-card-title">Continuity for existing users</h4>
+    </li>
+    <li class="awards-card awards-card--sla awards-span-4">
+      <h4 class="awards-card-title">Maintaining continuity for existing users</h4>
       <p class="awards-blurb">ADS accounts, settings, saved libraries, and alerts moved to SciX on November 16, 2026. Existing ADS links and queries now redirect to the matching SciX pages.</p>
-    </div>
-    <div class="awards-card awards-card--sla awards-span-4">
-      <h4 class="awards-card-title">Open to everyone</h4>
+    </li>
+    <li class="awards-card awards-card--sla awards-span-4">
+      <h4 class="awards-card-title">Staying open to everyone</h4>
       <p class="awards-blurb">SciX is free and does not require a login to search. Our code is open source, our API is free, and any AI models and datasets we develop for our curation tasks are made openly available for others to build on.</p>
-    </div>
-  </div>
+    </li>
+  </ul>
 </div>
 
 <h3 style="color: #5FBFAE;">What comes next</h3>
@@ -76,7 +76,7 @@ Moving ADS users to SciX is one step in a longer effort. The collection is still
 We also want SciX to work equally well for people in different fields. Users can already select a discipline, which influences how their results are ranked. However, query expansion and interpretation still use a common backbone today, and this can lead to surprising or low quality results. Discipline-aware search will close that gap by interpreting search terms the way researchers in each field use them. To make discovery even easier, we are investigating a natural-language query interface for SciX and building better integrations with AI assistants using standards such as the Model Context Protocol (MCP).
 
 <div class="highlight-box highlight-box-yellow">
-As more researchers turn to these tools, we aim for SciX to be a trusted foundation—linking directly to the papers, data, and software that drive discovery.
+As more researchers turn to these tools, SciX aims to be a foundation they can trust, one that connects papers to the data and software needed to validate their results.
 </div>
 
 <h3 style="color: #5FBFAE;">About the awards</h3>

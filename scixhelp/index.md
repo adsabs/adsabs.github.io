@@ -16,6 +16,10 @@ no-header: true
       <span class="tab-icon"><i class="fa fa-rocket"></i></span>
       Quick Start
     </button>
+    <button class="tab-button" onclick="openTab(event, 'ads-users')">
+      <span class="tab-icon"><i class="fa fa-exchange"></i></span>
+      ADS Users
+    </button>
     <button class="tab-button" onclick="openTab(event, 'api')">
       <span class="tab-icon"><i class="fa fa-code"></i></span>
       API
@@ -53,7 +57,7 @@ no-header: true
           <li><strong>Collaboration search:</strong> Click author twice + institution → <code>author:"Crutzen" author:"Andreae" inst:"Max Planck"</code> → Their joint Max Planck work</li>
         </ul>
         
-        <p>See our <a href="{{ site.baseurl }}/scixhelp/gettingstarted-scix">Getting Started Tutorial</a> for more tips.</p>
+        <p>See our <a href="{{ site.baseurl }}/scixhelp/gettingstarted-scix">Search Basics guides</a> for more tips.</p>
       </div>
     </div>
     
@@ -80,15 +84,9 @@ no-header: true
       <span class="faq-toggle">+</span>
     </div>
     <div class="faq-answer" id="faq16">
-      <p>Specify your discipline to boost relevant content and improve search results:</p>
-      
-        <p><strong>Choose discpline from the top-left menu (boosts content):</strong> Select a preferred discipline for your search. Note: "General Science" corresponds primarily to physics, computer science, and chemistry content. This choice doesn't filter out other disciplines but <em>boosts the most relevant content</em> to appear closer to the top of your search results.</p>
-      
-      <p><strong>Left panel (filters content):</strong> Select a collection by discipline to <strong>filter out results</strong> that don't belong to your selected discipline. This gives you a more focused view of results within your field.</p>
-      
-      <p><strong>Account benefits:</strong> If you <a href="https://scixplorer.org/user/account/register">create an account</a>, you can select your discipline once and it will stay selected for your future searches until you change it.</p>
-      
-        <p>Learn more about the <a href="#create-account">benefits of creating an account</a>.</p>
+      <p>Choose the discipline closest to your research from the menu in the upper left of the SciX header. Your discipline tailors the search page, which filters show first, some defaults, and which results rank highest when sorted by relevance. It does not limit what you search: every search covers all of SciX unless you add filters.</p>
+      <p>If you came from ADS, your discipline is set to Astrophysics; otherwise it starts as "No preferred discipline." It stays set until you change it, and you can change it from any page.</p>
+      <p>For everything a discipline changes, see <a href="{{ site.baseurl }}/scixhelp/search-scix/discipline-selection">Discipline Selection</a>.</p>
     </div>
   </div>
 
@@ -242,7 +240,7 @@ no-header: true
         <li><strong>Funded projects:</strong> <code>abs:"sea level rise" doctype:proposal has:credit</code> → find published authors who were funded to work on this topic</li>
         <li><strong>Citations:</strong> Search for <code>citations(author:”Mitrovica, Jerry”)</code>. Click on the <strong>Explore</strong> menu to create a paper network or an author network of these citations</li>
       </ul>
-      <p>Learn more in our <a href="{{ site.baseurl }}/scixhelp/gettingstarted-scix">Getting Started Tutorial</a>.</p>
+      <p>Learn more in our <a href="{{ site.baseurl }}/scixhelp/gettingstarted-scix">Search Basics guides</a>.</p>
     </div>
   </div>
   
@@ -263,6 +261,20 @@ no-header: true
     </div>
   </div>
   
+  <div class="faq-item" id="grant-applications">
+    <div class="faq-question" onclick="toggleFAQ('faq-grants')">
+      <h3>Can SciX help with my grant application?</h3>
+      <span class="faq-toggle">+</span>
+    </div>
+    <div class="faq-answer" id="faq-grants">
+      <ul>
+        <li><strong>Co-author list (for example, the NSF collaborator form):</strong> search for your papers, then choose <strong>Bulk Actions</strong> → <strong>Author Affiliations</strong> to build a list of your co-authors and their affiliations. See <a href="{{ site.baseurl }}/scixhelp/actions-scix/author-affiliation">Author Affiliation</a>.</li>
+        <li><strong>SciENcv CV:</strong> export your publications in RIS format, or add them to your ORCID profile and import them into SciENcv from there.</li>
+      </ul>
+      <p>Step-by-step details are in <a href="{{ site.baseurl }}/scixhelp/faq-scix/#submitting-grant-applications">Submitting Grant Applications</a> in the FAQ.</p>
+    </div>
+  </div>
+
   <div class="faq-item" id="exploration-features">
     <div class="faq-question" onclick="toggleFAQ('faq7')">
       <h3>What exploration and discovery features does SciX have?</h3>
@@ -346,6 +358,83 @@ no-header: true
 
   </div>
 
+  <!-- Quick Start for ADS Users Tab -->
+  <div id="ads-users" class="tab-content">
+    <div class="tab-header">
+      <h2>Quick Start for ADS Users</h2>
+      <p>Coming from ADS? Your account, libraries, and notifications all carry over to SciX. Here is what to expect and how to get the search experience you are used to. New to SciX altogether? Start with the <a href="#quickstart">Quick Start Guide</a>.</p>
+    </div>
+
+<div class="faq-container">
+  <div class="faq-item" id="ads-experience">
+    <div class="faq-question" onclick="toggleFAQ('faq-ads-experience')">
+      <h3>How do I get the ADS search experience I am used to?</h3>
+      <span class="faq-toggle">+</span>
+    </div>
+    <div class="faq-answer" id="faq-ads-experience">
+      <p>Set your discipline to <strong>Astrophysics</strong>, the best fit for ADS research, using the menu in the upper left of the SciX header (<a href="{{ site.baseurl }}/scixhelp/search-scix/discipline-selection">what a discipline changes</a>). Then choose how much of SciX you want to take on:</p>
+      <ul>
+        <li><strong>ADS Classic:</strong> select the <strong>Classic Form</strong> tab above the search bar. It works like the ADS Classic form, and shows the fielded query it builds below the Submit button.</li>
+        <li><strong>ADS Modern:</strong> set <strong>Search mode</strong>, just below the search bar, to <a href="{{ site.baseurl }}/scixhelp/search-scix/compatibility-mode">ADS compatibility mode</a>. Searches are limited to the Astronomy and Physics collections and sorted by date, newest first, as in ADS.</li>
+        <li><strong>Full SciX:</strong> leave Search mode on <strong>All relevant content</strong>. You search the whole SciX collection, with astronomy content ranked higher and results sorted by <a href="{{ site.baseurl }}/scixhelp/actions-scix/sort">relevance</a>. Use the <a href="{{ site.baseurl }}/scixhelp/search-scix/filter">collection filters</a> to narrow your results.</li>
+      </ul>
+      <img src="{{ site.baseurl }}/scixhelp/sciximg/ads-quickstart-discipline.png" class="img-responsive center-block" alt="SciX header with the discipline menu open and Astrophysics selected, the Classic Form, Modern Form and Paper Form tabs, and the Search mode menu below the search bar set to All relevant content.">
+      <p>The Classic Form tab and Search mode are only available when Astrophysics is selected. You can change your discipline at any time.</p>
+    </div>
+  </div>
+
+  <div class="faq-item" id="ads-libraries">
+    <div class="faq-question" onclick="toggleFAQ('faq-ads-libraries')">
+      <h3>What happens to my ADS libraries?</h3>
+      <span class="faq-toggle">+</span>
+    </div>
+    <div class="faq-answer" id="faq-ads-libraries">
+      <p>Your ADS libraries are automatically synced to your SciX account. To see them, <a href="https://scixplorer.org/user/account/login">log in to SciX</a> from the Account menu in the upper right, using your ADS email and password. There is nothing to import or convert.</p>
+      <img src="{{ site.baseurl }}/scixhelp/sciximg/ads-quickstart-account.png" class="img-responsive center-block" alt="SciX header with the Account menu open, showing Login and Signup.">
+      <p>New in SciX: you can now add your own annotations to the abstracts in your <a href="{{ site.baseurl }}/scixhelp/libraries-scix/creating-libraries">libraries</a>.</p>
+    </div>
+  </div>
+
+  <div class="faq-item" id="ads-settings">
+    <div class="faq-question" onclick="toggleFAQ('faq-ads-settings')">
+      <h3>What happens to my account settings?</h3>
+      <span class="faq-toggle">+</span>
+    </div>
+    <div class="faq-answer" id="faq-ads-settings">
+      <p>All of your choices are still there once you log in to SciX with your ADS credentials. <a href="{{ site.baseurl }}/scixhelp/userpreferences-scix/scix-account">Account settings</a> also offer a few new options if you care to explore:</p>
+      <ul>
+        <li>A citation format for copying citations, which can be different from your export format</li>
+        <li>A default sort order for search results</li>
+        <li>A default landing page</li>
+        <li>A default sort order for libraries</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="faq-item" id="ads-notifications">
+    <div class="faq-question" onclick="toggleFAQ('faq-ads-notifications')">
+      <h3>What happens to my email notifications?</h3>
+      <span class="faq-toggle">+</span>
+    </div>
+    <div class="faq-answer" id="faq-ads-notifications">
+      <p>They continue unchanged, even if you never log in to SciX. To review or edit them, log in with your ADS credentials and open your <a href="{{ site.baseurl }}/scixhelp/userpreferences-scix/myscix">mySciX notifications</a>.</p>
+    </div>
+  </div>
+
+  <div class="faq-item" id="ads-links">
+    <div class="faq-question" onclick="toggleFAQ('faq-ads-links')">
+      <h3>What happens to my links to ADS?</h3>
+      <span class="faq-toggle">+</span>
+    </div>
+    <div class="faq-answer" id="faq-ads-links">
+      <p>We will forward links to ADS pages to SciX, so you do not have to worry about links you have made to papers or other material in the past.</p>
+      <p>To update an abstract link yourself, replace <code>https://ui.adsabs.harvard.edu/</code> with <code>https://scixplorer.org/</code>.</p>
+    </div>
+  </div>
+</div>
+
+  </div>
+
   <!-- API Tab -->
   <div id="api" class="tab-content">
     <div class="tab-header">
@@ -376,7 +465,7 @@ no-header: true
         <h3><i class="fa fa-book"></i> Full Documentation</h3>
         <p>Comprehensive API reference with interactive examples:</p>
         <ul>
-          <li><strong>Interactive docs:</strong> <a href="https://ui.adsabs.harvard.edu/help/api/api-docs.html" target="_blank">Full API documentation</a> with live testing</li>
+          <li><strong>Interactive docs:</strong> <a href="{{ site.baseurl }}/scixhelp/api-scix/api-docs.html" target="_blank">Full API documentation</a> with live testing</li>
           <li><strong>Code examples:</strong> Python, R, and other language examples in our <a href="https://github.com/adsabs/adsabs-dev-api" target="_blank">GitHub repository</a></li>
           <li><strong>API terms:</strong> Read our <a href="{{ site.baseurl }}/scixhelp/terms-scix">API terms of use</a></li>
         </ul>
@@ -398,7 +487,7 @@ no-header: true
         <h3><i class="fa fa-cog"></i> Rate Limits & Support</h3>
         <p>API usage guidelines and support:</p>
         <ul>
-          <li><strong>Rate limits:</strong> All accounts have generous rate limits suitable for most use cases</li>
+          <li><strong>Rate limits:</strong> All accounts have generous rate limits suitable for most use cases (see our <a href="{{ site.baseurl }}/scixhelp/policies-scix/rate-limits">API rate limit policy</a>)</li>
           <li><strong>Higher limits:</strong> Contact us for increased rate limits if needed</li>
           <li><strong>Support:</strong> Email <a href="mailto:help@scixplorer.org">help@scixplorer.org</a> for API questions</li>
         </ul>
@@ -486,7 +575,7 @@ no-header: true
       <div class="video-item" id="beginning-a-literature-search">
         <div class="video-header" onclick="toggleVideo('video3')">
           <div class="video-thumbnail-wrapper">
-            <img src="https://img.youtube.com/vi/WsYbgdaC2Es/maxresdefault.jpg" alt="Beginning a Literature Search" class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/LKPNDAwJ8ag/maxresdefault.jpg" alt="Beginning a Literature Search" class="video-thumbnail">
             <div class="play-button-overlay">
               <i class="fa fa-play-circle"></i>
             </div>
@@ -496,7 +585,7 @@ no-header: true
             <span class="video-toggle">+</span>
           </div>
         </div>
-        <div class="video-content" id="video3" data-video-id="WsYbgdaC2Es">
+        <div class="video-content" id="video3" data-video-id="LKPNDAwJ8ag">
           <p class="video-description">Start your research journey with effective literature search techniques and discover relevant papers in your field.</p>
         </div>
       </div>
@@ -505,7 +594,7 @@ no-header: true
       <div class="video-item" id="searching-for-authors-with-common-names">
         <div class="video-header" onclick="toggleVideo('video4')">
           <div class="video-thumbnail-wrapper">
-            <img src="https://img.youtube.com/vi/aOq_JxQId4M/maxresdefault.jpg" alt="Searching for Authors with Common Names" class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/i6CRHYkUT0Y/maxresdefault.jpg" alt="Searching for Authors with Common Names" class="video-thumbnail">
             <div class="play-button-overlay">
               <i class="fa fa-play-circle"></i>
             </div>
@@ -515,27 +604,27 @@ no-header: true
             <span class="video-toggle">+</span>
           </div>
         </div>
-        <div class="video-content" id="video4" data-video-id="aOq_JxQId4M">
+        <div class="video-content" id="video4" data-video-id="i6CRHYkUT0Y">
           <p class="video-description">Master advanced author search techniques to find the right researcher when dealing with common names.</p>
         </div>
       </div>
 
       <!-- Video 5 -->
-      <div class="video-item" id="advanced-queries-and-operators">
+      <div class="video-item" id="building-a-library-calculating-metrics">
         <div class="video-header" onclick="toggleVideo('video5')">
           <div class="video-thumbnail-wrapper">
-            <img src="https://img.youtube.com/vi/tZaLIAoavv8/maxresdefault.jpg" alt="Advanced queries and operators" class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/rvocLFQLkhU/maxresdefault.jpg" alt="Building a Library & Calculating Metrics" class="video-thumbnail">
             <div class="play-button-overlay">
               <i class="fa fa-play-circle"></i>
             </div>
           </div>
           <div class="video-title-wrapper">
-            <h3>Advanced queries and operators</h3>
+            <h3>Building a Library & Calculating Metrics</h3>
             <span class="video-toggle">+</span>
           </div>
         </div>
-        <div class="video-content" id="video5" data-video-id="tZaLIAoavv8">
-          <p class="video-description">Refine a broad search with fielded queries, filters, and operators such as similar() and useful().</p>
+        <div class="video-content" id="video5" data-video-id="rvocLFQLkhU">
+          <p class="video-description">Track papers, build personal libraries, and explore citation trends and impact with ease.</p>
         </div>
       </div>
 
@@ -1466,9 +1555,11 @@ function toggleVideo(videoId) {
       const embedWrapper = document.createElement('div');
       embedWrapper.className = 'video-embed-wrapper';
       
+      const videoTitle = ((videoHeader.querySelector('h3') || {}).textContent || '').trim() || 'Video';
       const iframe = document.createElement('iframe');
       // Add enablejsapi=1 to enable YouTube API control
       iframe.src = 'https://www.youtube.com/embed/' + videoYoutubeId + '?autoplay=1&enablejsapi=1';
+      iframe.setAttribute('title', videoTitle);
       iframe.setAttribute('frameborder', '0');
       iframe.setAttribute('allow', 'autoplay; encrypted-media');
       iframe.setAttribute('allowfullscreen', '');

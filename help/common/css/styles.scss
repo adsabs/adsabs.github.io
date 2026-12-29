@@ -139,7 +139,7 @@ $nav-text-color: $text-color;
 
 // Import partials from `sass_dir` (defaults to `_sass`)
 @import 'bootstrap', 'layout', 'sidebar', 'darkmode';
-@import 'marketing', 'awards', 'scix-history', 'media', 'presentations', 'outreach', 'about-story';
+@import 'marketing', 'awards', 'scix-history', 'photobook', 'media', 'presentations', 'outreach', 'about-story';
 /* Home Page Styles */
 .home-page-content {
   width: 100%;
@@ -147,6 +147,9 @@ $nav-text-color: $text-color;
   margin: 0;
   padding: 0;
 }
+
+// Bibliography page; kept apart from the import list above.
+@import 'bibliography';
 
 .about-page {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -4369,7 +4372,7 @@ $nav-text-color: $text-color;
   margin-bottom: 15px;
 }
 
-.press-coverage-header h4 {
+.press-coverage-header h3 {
   margin: 0;
   font-size: 16px;
   font-weight: 600;
@@ -4454,13 +4457,13 @@ $nav-text-color: $text-color;
   transform: translateX(100%);
 }
 
-.press-coverage-box-desktop h4 {
+.press-coverage-box-desktop h3 {
   margin-top: 0;
   font-size: 16px;
   color: #495057;
 }
 
-.press-coverage-box-desktop h4 i {
+.press-coverage-box-desktop h3 i {
   margin-right: 8px;
 }
 

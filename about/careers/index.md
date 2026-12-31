@@ -3,34 +3,64 @@ layout: about
 title: "Careers@ADS"
 ---
 
-### Who we are
 
-The Astrophysics Data System (ADS) is the primary digital library portal for researchers in astronomy, astrophysics, planetary science and heliophysics. The ADS corpus consists of over 16 million documents and is growing at a rate of over ten thousand per week. Every astronomy paper ever published and nearly every physics and geophysics article refereed in the past 20 years is fully indexed by the ADS. Over 50,000 scientists and librarians use the ADS daily, all over the world.
+## Who we are
 
-Recently, the ADS team has been selected by NASA to extend its coverage and services into the fields of earth science and NASA funded research in the biological and physical sciences. This will create new opportunities for engagement between the ADS team and the other NASA science divisions, bringing together space and earth scientists in the pursuit of NASA's Science Mission Directorate goals.
+The [Science Explorer (SciX)](https://scixplorer.org), formerly the Astrophysics Data Service (ADS), is a NASA-funded digital library and research discovery platform serving the global scientific community. Building on our longstanding role in astronomy and astrophysics, we are expanding our services across the Earth and space sciences to support scientific discovery and interdisciplinary research.
 
-The ADS project develops and maintains services to facilitate the discovery and access of the scholarly literature published in the relevant fields of research.  The project embraces the spirit of openness long championed by NASA and the astronomy community in general: all the software we are developing is licensed under an open source license model and access to our data holdings is provided via an open API.
+Our platform connects nearly 40 million records—including scientific publications, software, and datasets—through powerful search, citation analysis, and integrations with scientific archives and other research resources. More than 50,000 scientists and librarians worldwide rely on our services every day, and our collection grows by over 10,000 records each week.
 
-The ADS has built a highly scalable and feature-rich platform using a modern development stack: a custom build of the open-source search engine Solr, a highly responsive UI engineered on top of React, a high performance distributed brokerage system, and cloud-based hosted services with Kubernetes in Amazon Web Services. The primary programming languages are Python, Java, and JavaScript/TypeScript.
+We are committed to open science: our software is open source, and our data holdings are accessible through an open API. Our work brings together scientific expertise and software engineering to tackle complex challenges in information retrieval, large-scale data processing, and scientific discovery.
 
-### Who we are looking for
-We currently do not have any job openings. 
+We develop and maintain a highly scalable platform built on a modern technology stack, including Apache Solr, React, Kubernetes, and Amazon Web Services (AWS). Our primary programming languages are Python, Java, and JavaScript/TypeScript.
 
-### What we offer
+Learn more about our mission at [scixplorer.org/home](https://scixplorer.org/home).
 
-The ADS project is funded by NASA through a cooperative agreement and provides its services to the entire worldwide research community in astronomy and physics. We are hosted by the Smithsonian Astrophysical Observatory at the Center for Astrophysics \| Harvard & Smithsonian (CfA) in Cambridge, Massachusetts (USA), one the largest and most diverse astrophysical institution in the world. Here, scientists carry out a broad program of research in astronomy, astrophysics, and earth and space sciences. By joining our group, you will be actively supporting the discovery and dissemination of scientific results to the worldwide research community!
+## Who we're looking for
 
-Some of the perks of the jobs include:
+We're a collaborative, multidisciplinary [team](../team) of about ten software developers and six curators working at the intersection of science and technology. We tackle complex technical challenges with a direct impact on how scientists around the world conduct their research.
 
-  * Work with a creative, multitalented team in a first-class academic environment contributing to the expansion of human knowledge
-  * Entry salary typically within the 82-152K range (with yearly revisions) for grades 11/12/13 in the Boston area (see [2024 location-dependent pay scales](https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/24Tables/html/BOS.aspx))
-  * [Generous benefits](https://pweb.cfa.harvard.edu/people/smithsonian-astrophysical-observatory-human-resources/sao-trust-fund-employee-benefits), flexible work hours, and local (to the Cambridge, MA area) telecommuting and hybrid options 
-  * Access to the astronomical community and events at the CfA and Harvard University
-  * Engage with users at community meetings and present your work at scientific conferences in astronomy and information science
+We're looking for curious, collaborative people who enjoy solving difficult problems, learning new technologies, and contributing to open-source software. We value initiative, thoughtful technical discussions, and different perspectives. We foster an inclusive, flexible work environment where team members can be themselves, grow professionally, and help shape the future of our platform.
 
-For more information, please see:
+### Current opening: Back-office developer
 
-  * [The ADS UI](https://ui.adsabs.harvard.edu)
-  * [The ADS Github repositories](https://github.com/adsabs)
-  * [Our Twitter page](https://twitter.com/adsabs)
-  * [The CfA website](https://www.cfa.harvard.edu/)
+We're looking for a software developer with an interest in building robust, scalable systems for scientific information discovery. Working primarily in Python, you'll contribute to the infrastructure that powers SciX, including:
+
+- Designing and improving large-scale data ingestion and processing pipelines.
+- Developing and maintaining REST APIs used by researchers and external applications.
+- Evolving our back-office architecture to support a growing, multidisciplinary collection.
+- Building new capabilities to support our search engine, natural language processing, and AI/ML initiatives.
+
+You'll work closely with other developers, curators, and scientists, with opportunities to contribute to technical design decisions and take ownership of meaningful projects.
+
+We encourage applications from minorities, women, protected veterans, individuals with disabilities, and all other qualified applicants.
+
+[View the full position description and apply](https://trustcareers.si.edu/en/postings/56b07480-716b-44ae-9d10-714b6fdb6e9d).
+
+
+## What we offer
+
+SciX is a NASA-funded project based at the Smithsonian Astrophysical Observatory, part of the **Center for Astrophysics &#124; Harvard & Smithsonian (CfA)** in Cambridge, Massachusetts. One of the world's largest and most diverse astrophysical research institutions, the CfA is home to a vibrant community of researchers, engineers, and technical professionals working across the Earth and space sciences.
+
+Joining SciX offers a unique opportunity to build a career in software engineering within a world-class scientific research environment.
+
+- **Meaningful work.** Build open-source software and research infrastructure that advance scientific discovery and support researchers around the world.
+- **Competitive compensation.** Typical starting salaries range from $84,000 to $136,000, depending on experience and grade level (GS-equivalent 11–13), with annual pay scale adjustments. See the [2026 Boston-area pay scales](https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/BOS.aspx).
+- **Flexibility and benefits.** Enjoy flexible working hours, hybrid work and local telecommuting options in the Cambridge area, and a [comprehensive benefits package](https://pweb.cfa.harvard.edu/people/smithsonian-astrophysical-observatory-human-resources/sao-trust-fund-employee-benefits).
+- **An intellectually stimulating environment.** Connect with the scientific community and take advantage of seminars, talks, and other academic events at the CfA and Harvard University.
+- **Professional growth and engagement.** Participate in scientific and technical conferences, engage directly with our user community, present your work, and contribute to the broader scientific software ecosystem.
+- **A collaborative team.** Work alongside colleagues with diverse technical and scientific expertise in an environment that values creativity, curiosity, and knowledge sharing.
+
+## Get to know us
+
+Curious about our work, our technology, or our research community? Explore what we do and where we work:
+
+- **[Explore SciX](https://scixplorer.org/)** — Experience the platform our team builds and maintains.
+- **[Explore our open-source code](https://github.com/adsabs)** — Get to know our software, architecture, and development practices.
+- **[Visit the Center for Astrophysics &#124; Harvard & Smithsonian](https://cfa.harvard.edu/)** — Discover the research community we're part of.
+- **[Watch our talks and demonstrations](https://youtube.com/@SciXCommunity)** — Learn about our latest developments, features, and scientific applications.
+
+**Connect with us**
+
+Follow our latest developments, community activities, and career opportunities on [LinkedIn](https://www.linkedin.com/company/scixcommunity), [X](https://twitter.com/SciXCommunity), [Mastodon](https://mastodon.social/@SciXCommunity), [Facebook](https://www.facebook.com/SciXCommunity), [Instagram](https://www.instagram.com/scixcommunity), and [Threads](https://www.threads.net/@scixcommunity).
+

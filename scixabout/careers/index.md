@@ -3,45 +3,64 @@ layout: about_scix
 title: "Careers@SciX"
 ---
 
-### Who we are
 
-The Science Explorer (SciX) is the expansion to the earth sciences of the Astrophysics Data Service (ADS), the primary digital library portal for researchers in astronomy, astrophysics, planetary science and heliophysics. Learn more about SciX's mission and features [in our home page](https://scixplorer.org/home).
+## Who we are
 
-The SciX corpus consists of over 30 million bibliographic records, including referred papers, preprints, gray literature, software, and datasets. The collection expands at a rate of over ten thousand entries per week. Every astronomy paper ever published and nearly every physics and space science article is fully indexed by SciX. Launched in 2023, the earth science collection will be complete in early 2026. Globally, over 50,000 scientists and librarians use SciX daily, all over the world.
+The [Science Explorer (SciX)](https://scixplorer.org), formerly the Astrophysics Data Service (ADS), is a NASA-funded digital library and research discovery platform serving the global scientific community. Building on our longstanding role in astronomy and astrophysics, we are expanding our services across the Earth and space sciences to support scientific discovery and interdisciplinary research.
 
-In addition to indexing and searching abstracts and full-text of publications, SciX tracks citations and usage of its records to provide advanced discovery and evaluation capabilities. Integrated in its collections are also a rich web of links to electronic articles available from publishers’ websites, preprints, astronomical object information, planetary features, data catalogs, and data sets hosted by external archives. SciX currently links to over 26 million records maintained by our collaborators. 
+Our platform connects nearly 40 million records—including scientific publications, software, and datasets—through powerful search, citation analysis, and integrations with scientific archives and other research resources. More than 50,000 scientists and librarians worldwide rely on our services every day, and our collection grows by over 10,000 records each week.
 
-In 2021, NASA asked us to extend our comprehensive services to earth science, planetary science, heliophysics, and NASA-funded research in the biological and physical sciences. Consequently, we changed our name to SciX to reflect our broader, multidisciplinary mission. We are excited for the new opportunities to engage with all the NASA science divisions, bringing together earth and space scientists to facilitate cutting-edge science. 
+We are committed to open science: our software is open source, and our data holdings are accessible through an open API. Our work brings together scientific expertise and software engineering to tackle complex challenges in information retrieval, large-scale data processing, and scientific discovery.
 
-SciX develops and maintains services to facilitate the discovery and access of the scholarly literature published in the relevant fields of research. We embraces the spirit of openness long championed by NASA: all the software we are developing is licensed under an open source license model and access to our data holdings is provided via an open API.
+We develop and maintain a highly scalable platform built on a modern technology stack, including Apache Solr, React, Kubernetes, and Amazon Web Services (AWS). Our primary programming languages are Python, Java, and JavaScript/TypeScript.
 
-SciX has built a highly scalable and feature-rich platform using a modern development stack: a custom build of the open-source search engine Solr, a highly responsive UI engineered on top of React, a high performance distributed brokerage system, and cloud-based hosted services with Kubernetes in Amazon Web Services. The primary programming languages are Python, Java, and JavaScript/TypeScript.
+Learn more about our mission at [scixplorer.org/home](https://scixplorer.org/home).
 
-### Who we are looking for
-We currently do not have any job openings. 
+## Who we're looking for
 
-### What we offer
+We're a collaborative, multidisciplinary [team](../team) of about ten software developers and six curators working at the intersection of science and technology. We tackle complex technical challenges with a direct impact on how scientists around the world conduct their research.
 
-NASA funds SciX through a cooperative agreement.  We are hosted by the Smithsonian Astrophysical Observatory at the Center for Astrophysics \| Harvard & Smithsonian (CfA) in Cambridge, Massachusetts (USA), one the largest and most diverse astrophysical institutions in the world and home of a growing earth science community. Here, scientists carry out a broad program of research in earth and space sciences. By joining us, you will be actively supporting the discovery and dissemination of scientific results to the worldwide research community!
+We're looking for curious, collaborative people who enjoy solving difficult problems, learning new technologies, and contributing to open-source software. We value initiative, thoughtful technical discussions, and different perspectives. We foster an inclusive, flexible work environment where team members can be themselves, grow professionally, and help shape the future of our platform.
 
-Some of the perks of the jobs include:
+### Current opening: Back-office developer
 
-  * Work with a creative, multi-talented team in a first-class academic environment contributing to the expansion of human knowledge
-  * Entry salary typically within the 82-152K range (with yearly revisions) for grades 11/12/13 in the Boston area (see [2024 location-dependent pay scales](https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/24Tables/html/BOS.aspx))
-  * [Generous benefits](https://pweb.cfa.harvard.edu/people/smithsonian-astrophysical-observatory-human-resources/sao-trust-fund-employee-benefits), flexible work hours, and local (to the Cambridge, MA area) telecommuting and hybrid options
-  * Access to the scientific community and events at the CfA and Harvard University
-  * Engage with users at community meetings and present your work at scientific conferences in astronomy and information science
+We're looking for a software developer with an interest in building robust, scalable systems for scientific information discovery. Working primarily in Python, you'll contribute to the infrastructure that powers SciX, including:
 
-For more information, please see:
+- Designing and improving large-scale data ingestion and processing pipelines.
+- Developing and maintaining REST APIs used by researchers and external applications.
+- Evolving our back-office architecture to support a growing, multidisciplinary collection.
+- Building new capabilities to support our search engine, natural language processing, and AI/ML initiatives.
 
-  * [The SciX UI](https://scixplorer.org/)
-  * [The ADS Github repositories](https://github.com/adsabs)
-  * Our Twitter pages ([SciX](https://twitter.com/SciXCommunity), [ADS](https://twitter.com/adsabs)) 
-  * [LinkedIn](https://www.linkedin.com/company/scixcommunity) 
-  * Facebook ([Page](https://www.facebook.com/SciXCommunity), [Group](https://www.facebook.com/groups/scixcommunity))
-  * [Instagram](https://www.instagram.com/scixcommunity/suiHmQaZCStjdBQ53vCc/edit)
-  * [Threads](https://www.threads.net/@scixcommunity)
-  * [Mastodon](https://mastodon.social/@SciXCommunity)
-  * YouTube ([SciX](https://youtube.com/@SciXCommunity), [ADS]())
-  * [The CfA website](https://cfa.harvard.edu/)
+You'll work closely with other developers, curators, and scientists, with opportunities to contribute to technical design decisions and take ownership of meaningful projects.
+
+We encourage applications from minorities, women, protected veterans, individuals with disabilities, and all other qualified applicants.
+
+[View the full position description and apply](https://trustcareers.si.edu/en/postings/56b07480-716b-44ae-9d10-714b6fdb6e9d).
+
+
+## What we offer
+
+SciX is a NASA-funded project based at the Smithsonian Astrophysical Observatory, part of the **Center for Astrophysics &#124; Harvard & Smithsonian (CfA)** in Cambridge, Massachusetts. One of the world's largest and most diverse astrophysical research institutions, the CfA is home to a vibrant community of researchers, engineers, and technical professionals working across the Earth and space sciences.
+
+Joining SciX offers a unique opportunity to build a career in software engineering within a world-class scientific research environment.
+
+- **Meaningful work.** Build open-source software and research infrastructure that advance scientific discovery and support researchers around the world.
+- **Competitive compensation.** Typical starting salaries range from $84,000 to $136,000, depending on experience and grade level (GS-equivalent 11–13), with annual pay scale adjustments. See the [2026 Boston-area pay scales](https://www.opm.gov/policy-data-oversight/pay-leave/salaries-wages/salary-tables/26Tables/html/BOS.aspx).
+- **Flexibility and benefits.** Enjoy flexible working hours, hybrid work and local telecommuting options in the Cambridge area, and a [comprehensive benefits package](https://pweb.cfa.harvard.edu/people/smithsonian-astrophysical-observatory-human-resources/sao-trust-fund-employee-benefits).
+- **An intellectually stimulating environment.** Connect with the scientific community and take advantage of seminars, talks, and other academic events at the CfA and Harvard University.
+- **Professional growth and engagement.** Participate in scientific and technical conferences, engage directly with our user community, present your work, and contribute to the broader scientific software ecosystem.
+- **A collaborative team.** Work alongside colleagues with diverse technical and scientific expertise in an environment that values creativity, curiosity, and knowledge sharing.
+
+## Get to know us
+
+Curious about our work, our technology, or our research community? Explore what we do and where we work:
+
+- **[Explore SciX](https://scixplorer.org/)** — Experience the platform our team builds and maintains.
+- **[Explore our open-source code](https://github.com/adsabs)** — Get to know our software, architecture, and development practices.
+- **[Visit the Center for Astrophysics &#124; Harvard & Smithsonian](https://cfa.harvard.edu/)** — Discover the research community we're part of.
+- **[Watch our talks and demonstrations](https://youtube.com/@SciXCommunity)** — Learn about our latest developments, features, and scientific applications.
+
+**Connect with us**
+
+Follow our latest developments, community activities, and career opportunities on [LinkedIn](https://www.linkedin.com/company/scixcommunity), [X](https://twitter.com/SciXCommunity), [Mastodon](https://mastodon.social/@SciXCommunity), [Facebook](https://www.facebook.com/SciXCommunity), [Instagram](https://www.instagram.com/scixcommunity), and [Threads](https://www.threads.net/@scixcommunity).
 
